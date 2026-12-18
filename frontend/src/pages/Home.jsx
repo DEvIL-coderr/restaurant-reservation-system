@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import HorseImage from "../components/HorseImage";
 
 function Home() {
     const token = localStorage.getItem("token");
@@ -99,6 +100,8 @@ function Home() {
                     </div>
 
                 </div>
+
+                <HorseImage />
 
             </main>
 
