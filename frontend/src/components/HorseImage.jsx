@@ -1,3 +1,5 @@
+import "./HorseImage.css";
+
 function HorseImage() {
     return (
         <section className="horse-image-section" aria-label="Horse image">
